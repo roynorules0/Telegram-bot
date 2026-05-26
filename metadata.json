@@ -1,0 +1,6 @@
+{
+  "name": "AI Support Handover Gateway",
+  "description": "Modern AI Customer Support App with a Telegram-based Human Handover System, typing animations, and premium dark glassmorphic UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
